@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.db
+.pytest_cache/
+.mypy_cache/
+coverage/
+htmlcov/
+*.log
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+build/
+out/
+.vercel/
+.turbo/
+*.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment
+.env
+.env.development
+.env.production
+.env.local
+.env.*.local
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Project specific
+NLP-SQL-BACKEND/NLP-SQL-BACKEND/app.log
+NLP-SQL-BACKEND/NLP-SQL-BACKEND/.env
+NLP-SQL-FRONTEND/.env
+verify_mongodb_nlp.py
+seed_mongodb.py
+test_json_repair.py
+system_data.db
+test_mongo_tenant.db
+seed_postgres.py
